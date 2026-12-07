@@ -1,0 +1,11 @@
+Software	Version_used	Role	Evidence_in_local_records
+STAR	2.7.10b	RNA-seq alignment	E. shiquicus STAR run logs
+featureCounts	2.1.1	Gene-level read counting	Archived gene_counts.txt command header
+BUSCO	5.2.1	Four focal proteomes, metazoa_odb10, protein mode	S1_BUSCO_four_focal_species.tsv
+BUSCO	6.0.0	Additional seven-species BUSCO screening	paper_data_bundle/run_S1_BUSCO_new7.log; not the four-focal-genome panel
+R	Not recorded	DESeq2 analysis and other R workflows	No local sessionInfo/version capture found
+DESeq2	Not recorded	Exploratory E. shiquicus differential expression	No local package-version capture found
+IQ-TREE	Not recorded	Ancestral-state and protein phylogenetic workflows	No local .iqtree report or version line found
+Python	Not recorded	Analysis and plotting workflows	Scripts use Python 3; exact run environment not recorded
+Python packages	Not recorded	Data processing and plotting dependencies	No local lockfile/requirements capture found
+Node.js	Not recorded	Table and supplementary-figure scripts	No local runtime version capture found
